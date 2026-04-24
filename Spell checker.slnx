@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Spell checker.vcxproj" Id="545babaf-2160-4a9a-8be4-49cf990846d9" />
+</Solution>
